@@ -1,0 +1,6 @@
+# Client raw data
+data/raw/
+
+# DuckDB database
+data/*.duckdb
+data/**/*.duckdb
